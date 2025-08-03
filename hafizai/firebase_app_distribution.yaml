@@ -1,0 +1,4 @@
+# Firebase App Distribution Configuration
+app_id: "your-firebase-app-id"
+groups: "testers"
+release_notes: "Hafizai iOS Test Build" 
